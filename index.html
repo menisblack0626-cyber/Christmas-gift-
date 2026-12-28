@@ -1,0 +1,419 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+  <meta charset="UTF-8" />\
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />\
+  <title>A Little Something for December \uc0\u10024 </title>\
+\
+  <!-- Link preview tags for messages -->\
+  <meta property="og:title" content="A Little Something for December \uc0\u10024 " />\
+  <meta property="og:description" content="Happy new month to all of you. May December treat every one of us gently \'97 with soft mornings, good laughs..." />\
+  <meta property="og:type" content="website" />\
+\
+  <style>\
+    * \{ box-sizing: border-box; margin: 0; padding: 0; \}\
+\
+    body \{\
+      min-height: 100vh;\
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;\
+      background: radial-gradient(circle at top, #1f3b2c 0%, #0f1f17 55%, #070d0a 100%);\
+      color: #f8f5ec;\
+      display: flex;\
+      align-items: center;\
+      justify-content: center;\
+      overflow: hidden;\
+      padding: 20px;\
+      text-align: center;\
+    \}\
+\
+    body.shake \{\
+      animation: shake 0.12s infinite;\
+    \}\
+\
+    @keyframes shake \{\
+      0% \{ transform: translate(0, 0) rotate(0deg); \}\
+      25% \{ transform: translate(-8px, 6px) rotate(-1.5deg); \}\
+      50% \{ transform: translate(8px, -6px) rotate(1.5deg); \}\
+      75% \{ transform: translate(-6px, -8px) rotate(-1deg); \}\
+      100% \{ transform: translate(6px, 8px) rotate(1deg); \}\
+    \}\
+\
+    /* Twinkling lights bar */\
+    .lights \{\
+      position: fixed;\
+      top: 0;\
+      left: 0;\
+      right: 0;\
+      display: flex;\
+      justify-content: space-around;\
+      padding: 10px 16px;\
+      z-index: 2;\
+      pointer-events: none;\
+    \}\
+\
+    .bulb \{\
+      width: 12px;\
+      height: 16px;\
+      border-radius: 50%;\
+      animation: twinkle 1.6s infinite alternate;\
+      box-shadow: 0 0 12px currentColor;\
+    \}\
+\
+    .bulb:nth-child(4n+1) \{ color: #ff4d4d; background: #ff4d4d; animation-delay: 0s; \}\
+    .bulb:nth-child(4n+2) \{ color: #ffd166; background: #ffd166; animation-delay: 0.4s; \}\
+    .bulb:nth-child(4n+3) \{ color: #4ade80; background: #4ade80; animation-delay: 0.8s; \}\
+    .bulb:nth-child(4n+4) \{ color: #60a5fa; background: #60a5fa; animation-delay: 1.2s; \}\
+\
+    @keyframes twinkle \{\
+      from \{ opacity: 0.45; transform: scale(0.9); \}\
+      to \{ opacity: 1; transform: scale(1.1); \}\
+    \}\
+\
+    /* Snow */\
+    .snow \{\
+      position: fixed;\
+      inset: 0;\
+      pointer-events: none;\
+      z-index: 1;\
+    \}\
+\
+    .flake \{\
+      position: absolute;\
+      top: -10px;\
+      color: rgba(255, 255, 255, 0.85);\
+      user-select: none;\
+      animation: fall linear infinite;\
+    \}\
+\
+    @keyframes fall \{\
+      to \{ transform: translateY(110vh) rotate(360deg); \}\
+    \}\
+\
+    /* Discreet audio settings button */\
+    .audio-btn \{\
+      position: fixed;\
+      top: 14px;\
+      right: 14px;\
+      z-index: 10;\
+      background: rgba(255, 255, 255, 0.08);\
+      border: 1px solid rgba(255, 255, 255, 0.16);\
+      color: rgba(255, 255, 255, 0.6);\
+      font-size: 12px;\
+      padding: 6px 10px;\
+      border-radius: 999px;\
+      cursor: pointer;\
+      backdrop-filter: blur(6px);\
+    \}\
+\
+    .audio-btn:hover \{\
+      color: #fff;\
+      background: rgba(255, 255, 255, 0.16);\
+    \}\
+\
+    /* Main Card */\
+    .card \{\
+      position: relative;\
+      z-index: 3;\
+      max-width: 460px;\
+      width: 100%;\
+      background: rgba(20, 38, 28, 0.82);\
+      border: 1px solid rgba(255, 215, 128, 0.28);\
+      border-radius: 24px;\
+      padding: 36px 28px;\
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);\
+      backdrop-filter: blur(12px);\
+    \}\
+\
+    .tag \{\
+      display: inline-block;\
+      font-size: 12px;\
+      letter-spacing: 0.12em;\
+      text-transform: uppercase;\
+      color: #ffd166;\
+      margin-bottom: 12px;\
+    \}\
+\
+    h1 \{\
+      font-size: 28px;\
+      line-height: 1.25;\
+      margin-bottom: 14px;\
+    \}\
+\
+    p \{\
+      font-size: 16px;\
+      line-height: 1.6;\
+      color: #e2e8e4;\
+      margin-bottom: 24px;\
+    \}\
+\
+    .gift-icon \{\
+      font-size: 64px;\
+      margin-bottom: 16px;\
+      display: inline-block;\
+      animation: bounce 2s infinite;\
+    \}\
+\
+    @keyframes bounce \{\
+      0%, 100% \{ transform: translateY(0); \}\
+      50% \{ transform: translateY(-8px); \}\
+    \}\
+\
+    .btn-primary \{\
+      width: 100%;\
+      padding: 15px 24px;\
+      font-size: 18px;\
+      font-weight: 700;\
+      border: none;\
+      border-radius: 14px;\
+      cursor: pointer;\
+      color: #fff;\
+      background: linear-gradient(135deg, #d62828, #b5171e);\
+      box-shadow: 0 10px 24px rgba(214, 40, 40, 0.45);\
+      transition: transform 0.12s ease, filter 0.12s ease;\
+    \}\
+\
+    .btn-primary:hover \{ filter: brightness(1.08); \}\
+    .btn-primary:active \{ transform: scale(0.97); \}\
+\
+    /* Reveal screen */\
+    .reveal \{ display: none; \}\
+    .reveal.show \{ display: block; \}\
+    .intro.hide \{ display: none; \}\
+\
+    .reveal h1 \{\
+      color: #ffd166;\
+      font-size: 34px;\
+    \}\
+\
+    .controls \{\
+      display: flex;\
+      gap: 10px;\
+      justify-content: center;\
+      margin-top: 16px;\
+    \}\
+\
+    .btn-secondary \{\
+      flex: 1;\
+      padding: 10px 14px;\
+      border-radius: 10px;\
+      border: 1px solid rgba(255, 255, 255, 0.2);\
+      background: rgba(255, 255, 255, 0.08);\
+      color: #fff;\
+      font-size: 14px;\
+      font-weight: 600;\
+      cursor: pointer;\
+    \}\
+\
+    .btn-secondary:hover \{ background: rgba(255, 255, 255, 0.16); \}\
+\
+    /* Confetti */\
+    .confetti \{\
+      position: fixed;\
+      width: 10px;\
+      height: 10px;\
+      top: -12px;\
+      z-index: 4;\
+      pointer-events: none;\
+      animation: confettiFall linear forwards;\
+    \}\
+\
+    @keyframes confettiFall \{\
+      to \{\
+        transform: translateY(110vh) rotate(720deg);\
+        opacity: 0;\
+      \}\
+    \}\
+  </style>\
+</head>\
+<body>\
+  <div class="lights" id="lights"></div>\
+  <div class="snow" id="snow"></div>\
+\
+  <button class="audio-btn" id="pickAudioBtn" title="Choose custom prank audio">\uc0\u9881 \u65039  Audio</button>\
+  <input type="file" id="audioFileInput" accept="audio/*" hidden />\
+\
+  <main class="card">\
+    <section class="intro" id="intro">\
+      <div class="gift-icon">\uc0\u55356 \u57217 </div>\
+      <div class="tag">Merry Christmas &amp; Happy December</div>\
+      <h1>A Little Something for December \uc0\u10024 </h1>\
+      <p>\
+        Happy new month to all of you. May December treat every one of us gently \'97\
+        with soft mornings, good laughs, warm memories, and a special little surprise waiting below.\
+      </p>\
+      <button class="btn-primary" id="openGiftBtn">Open Gift \uc0\u55356 \u57217 </button>\
+    </section>\
+\
+    <section class="reveal" id="reveal">\
+      <div class="gift-icon">\uc0\u55356 \u57220 \u55357 \u56834 </div>\
+      <div class="tag">Surprise!</div>\
+      <h1>HO HO GOTCHA!</h1>\
+      <p>You really thought it was a wholesome Christmas card. Happy holidays!</p>\
+      <div class="controls">\
+        <button class="btn-secondary" id="replayBtn">\uc0\u55357 \u56586  Replay</button>\
+        <button class="btn-secondary" id="muteBtn">\uc0\u55357 \u56583  Stop</button>\
+        <button class="btn-secondary" id="resetBtn">\uc0\u8617  Reset</button>\
+      </div>\
+    </section>\
+  </main>\
+\
+  <script>\
+    // Twinkling lights\
+    const lightsEl = document.getElementById("lights");\
+    for (let i = 0; i < 18; i++) \{\
+      const b = document.createElement("div");\
+      b.className = "bulb";\
+      lightsEl.appendChild(b);\
+    \}\
+\
+    // Falling snow\
+    const snowEl = document.getElementById("snow");\
+    for (let i = 0; i < 36; i++) \{\
+      const f = document.createElement("div");\
+      f.className = "flake";\
+      f.textContent = "\uc0\u10052 ";\
+      f.style.left = Math.random() * 100 + "vw";\
+      f.style.fontSize = 10 + Math.random() * 14 + "px";\
+      f.style.animationDuration = 5 + Math.random() * 8 + "s";\
+      f.style.animationDelay = Math.random() * 5 + "s";\
+      snowEl.appendChild(f);\
+    \}\
+\
+    // Web Audio API amplifier (4.5x gain + compressor)\
+    let audioCtx = null;\
+    let customBuffer = null;\
+    let activeSource = null;\
+\
+    function getAudioCtx() \{\
+      if (!audioCtx) \{\
+        const AudioContext = window.AudioContext || window.webkitAudioContext;\
+        audioCtx = new AudioContext();\
+      \}\
+      if (audioCtx.state === "suspended") \{\
+        audioCtx.resume();\
+      \}\
+      return audioCtx;\
+    \}\
+\
+    async function loadRepoAudio() \{\
+      try \{\
+        const res = await fetch("./prank.mp3");\
+        if (!res.ok) return;\
+        const arr = await res.arrayBuffer();\
+        const ctx = getAudioCtx();\
+        customBuffer = await ctx.decodeAudioData(arr);\
+      \} catch (e) \{\
+        // Fallback synth will be used if prank.mp3 is missing\
+      \}\
+    \}\
+\
+    // Pick custom audio from device\
+    const pickAudioBtn = document.getElementById("pickAudioBtn");\
+    const audioFileInput = document.getElementById("audioFileInput");\
+\
+    pickAudioBtn.addEventListener("click", () => audioFileInput.click());\
+    audioFileInput.addEventListener("change", async (e) => \{\
+      const file = e.target.files[0];\
+      if (!file) return;\
+      const ctx = getAudioCtx();\
+      const arr = await file.arrayBuffer();\
+      customBuffer = await ctx.decodeAudioData(arr);\
+      pickAudioBtn.textContent = "\uc0\u9989  Loaded";\
+    \});\
+\
+    function stopSound() \{\
+      if (activeSource) \{\
+        try \{ activeSource.stop(); \} catch (_) \{\}\
+        activeSource = null;\
+      \}\
+      document.body.classList.remove("shake");\
+    \}\
+\
+    function playAmplifiedFallback(ctx, outNode) \{\
+      const now = ctx.currentTime;\
+      const notes = [440, 415, 392, 370];\
+      notes.forEach((freq, i) => \{\
+        const osc = ctx.createOscillator();\
+        const g = ctx.createGain();\
+        osc.type = "sawtooth";\
+        osc.frequency.setValueAtTime(freq, now + i * 0.25);\
+        osc.frequency.exponentialRampToValueAtTime(freq * 0.85, now + i * 0.25 + 0.22);\
+        g.gain.setValueAtTime(0.9, now + i * 0.25);\
+        g.gain.exponentialRampToValueAtTime(0.01, now + i * 0.25 + 0.24);\
+        osc.connect(g);\
+        g.connect(outNode);\
+        osc.start(now + i * 0.25);\
+        osc.stop(now + i * 0.25 + 0.25);\
+      \});\
+    \}\
+\
+    async function triggerPrank() \{\
+      stopSound();\
+      const ctx = getAudioCtx();\
+\
+      if (!customBuffer) \{\
+        await loadRepoAudio();\
+      \}\
+\
+      // 4.5x boost -> dynamics compressor -> speakers\
+      const gainNode = ctx.createGain();\
+      gainNode.gain.value = 4.5;\
+\
+      const compressor = ctx.createDynamicsCompressor();\
+      compressor.threshold.value = -10;\
+      compressor.knee.value = 12;\
+      compressor.ratio.value = 12;\
+      compressor.attack.value = 0.003;\
+      compressor.release.value = 0.2;\
+\
+      gainNode.connect(compressor);\
+      compressor.connect(ctx.destination);\
+\
+      if (customBuffer) \{\
+        const src = ctx.createBufferSource();\
+        src.buffer = customBuffer;\
+        src.loop = true;\
+        src.connect(gainNode);\
+        src.start(0);\
+        activeSource = src;\
+      \} else \{\
+        playAmplifiedFallback(ctx, gainNode);\
+      \}\
+\
+      document.getElementById("intro").classList.add("hide");\
+      document.getElementById("reveal").classList.add("show");\
+      document.body.classList.add("shake");\
+      launchConfetti();\
+    \}\
+\
+    function launchConfetti() \{\
+      const colors = ["#ff4d4d", "#ffd166", "#4ade80", "#60a5fa", "#ffffff"];\
+      for (let i = 0; i < 65; i++) \{\
+        const c = document.createElement("div");\
+        c.className = "confetti";\
+        c.style.left = Math.random() * 100 + "vw";\
+        c.style.background = colors[Math.floor(Math.random() * colors.length)];\
+        c.style.animationDuration = 1.6 + Math.random() * 2 + "s";\
+        document.body.appendChild(c);\
+        setTimeout(() => c.remove(), 3800);\
+      \}\
+    \}\
+\
+    document.getElementById("openGiftBtn").addEventListener("click", triggerPrank);\
+    document.getElementById("replayBtn").addEventListener("click", triggerPrank);\
+    document.getElementById("muteBtn").addEventListener("click", stopSound);\
+    document.getElementById("resetBtn").addEventListener("click", () => \{\
+      stopSound();\
+      document.getElementById("reveal").classList.remove("show");\
+      document.getElementById("intro").classList.remove("hide");\
+    \});\
+  </script>\
+</body>\
+</html>}
